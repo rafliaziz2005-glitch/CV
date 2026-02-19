@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil Saya</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    margin:0;
+}
+
+.container{
+    max-width:850px;
+    margin:40px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#2c3e50;
+}
+
+h2{
+    color:#34495e;
+    border-bottom:2px solid #eee;
+    padding-bottom:5px;
+}
+
+/* FOTO PROFIL */
+.profile-img{
+    display:block;
+    margin:25px auto;
+    width:190px;
+    height:190px;
+    border-radius:50%;
+    object-fit:cover;
+    object-position:center 60%;
+    border:4px solid white;
+    box-shadow:0 6px 18px rgba(0,0,0,0.25);
+    transition:0.3s;
+}
+
+.profile-img:hover{
+    transform:scale(1.05);
+}
+
+ul,ol{
+    padding-left:20px;
+}
+
+li{
+    margin-bottom:6px;
+}
+
+/* TABLE JADWAL */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+table, th, td{
+    border:1px solid #ddd;
+}
+
+th{
+    background:#3498db;
+    color:white;
+}
+
+th, td{
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+
+.contact a{
+    text-decoration:none;
+    color:#2980b9;
+}
+
+.social{
+    text-align:center;
+    margin-top:15px;
+}
+
+.social a{
+    margin:0 10px;
+    text-decoration:none;
+    color:#3498db;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    margin-top:20px;
+    color:#777;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌟 BIODATA PRIBADI 🌟</h1>
+
+<h2>Foto Profil</h2>
+<img src="profile.jpeg" alt="Foto Profil" class="profile-img">
+
+<h2>📝 Tentang Saya</h2>
+<p>
+Halo! Nama saya <b>Muhammad Rafli Aziz Silalahi</b>. Saya mahasiswa semester 4 jurusan Sistem Informasi yang memiliki minat pada dunia teknologi, khususnya pemrograman dan pengembangan sistem. Saya terus belajar dan mengembangkan kemampuan di bidang IT.
+</p>
+
+<h2>📋 Data Pribadi</h2>
+<ul>
+<li><b>Nama:</b> Muhammad Rafli Aziz Silalahi</li>
+<li><b>TTL:</b> Medan, 08 Agustus 2005</li>
+<li><b>Alamat:</b> JL. B Barisan I</li>
+<li><b>Status:</b> Belum Menikah</li>
+<li><b>Agama:</b> Islam</li>
+<li><b>Warga Negara:</b> Indonesia</li>
+</ul>
+
+<h2>🎨 Hobi</h2>
+<ul>
+<li>Belajar Teknologi</li>
+<li>Membaca Buku</li>
+<li>Jogging & Berenang</li>
+<li>Bermain Game</li>
+<li>Traveling</li>
+</ul>
+
+<h2>🎓 Pendidikan</h2>
+<ol>
+<li>Global Prima National Plus (2011 - 2017)</li>
+<li>SMP Negeri 07 Medan (2017 - 2020)</li>
+<li>SMA Negeri 03 Medan - IPA (2020 - 2023)</li>
+<li>Universitas Muhammadiyah Sumatera Utara - Sistem Informasi (2024 - Sekarang)</li>
+</ol>
+
+<h2>💻 Keterampilan</h2>
+<ul>
+<li>HTML, CSS, JavaScript</li>
+<li>Python & Java</li>
+<li>React & Node.js</li>
+<li>MySQL & MongoDB</li>
+<li>Git & Linux</li>
+</ul>
+
+<!-- PENCAPAIAN REALISTIS MAHASISWA SEMESTER 4 -->
+<h2>🏆 Pencapaian</h2>
+<ul>
+<li>Berhasil menyelesaikan perkuliahan hingga semester 4 dengan baik.</li>
+<li>Menyelesaikan berbagai tugas project seperti pembuatan website dan program sederhana.</li>
+<li>Mampu menggunakan HTML, CSS, dan dasar JavaScript untuk membuat halaman web.</li>
+<li>Mengerjakan tugas pemrograman menggunakan Python dan Java.</li>
+<li>Memahami dasar database seperti MySQL dan pembuatan query sederhana.</li>
+<li>Aktif belajar mandiri melalui internet, dokumentasi, dan praktik coding.</li>
+<li>Pernah membuat aplikasi sederhana berbasis GUI / Web untuk tugas kuliah.</li>
+</ul>
+
+<!-- JADWAL HARIAN -->
+<h2>📅 Jadwal Harian</h2>
+<table>
+<tr>
+<th>Waktu</th>
+<th>Kegiatan</th>
+</tr>
+<tr>
+<td>06:00 - 07:00</td>
+<td>Bangun & Persiapan</td>
+</tr>
+<tr>
+<td>07:30 - 12:00</td>
+<td>Kuliah</td>
+</tr>
+<tr>
+<td>12:00 - 13:00</td>
+<td>Istirahat & Makan</td>
+</tr>
+<tr>
+<td>13:00 - 16:00</td>
+<td>Belajar / Coding</td>
+</tr>
+<tr>
+<td>16:30 - 18:00</td>
+<td>Olahraga / Santai</td>
+</tr>
+<tr>
+<td>19:30 - 22:00</td>
+<td>Mengerjakan Tugas / Project</td>
+</tr>
+</table>
+
+<h2>📞 Kontak</h2>
+<ul class="contact">
+<li>Email: <a href="mailto:rafli@email.com">rafli@email.com</a></li>
+<li>Telepon: <a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+<li>GitHub: <a href="https://github.com" target="_blank">github.com</a></li>
+</ul>
+
+<div class="social">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">Twitter</a>
+</div>
+
+<footer>
+&copy; 2026 - Halaman Profil HTML
+</footer>
+
+</div>
+
+</body>
+</html>
